@@ -1,0 +1,928 @@
+
+@mixin table{
+    column-count: auto;
+    table-layout: auto;
+     td, th , tr {
+
+        border: 3px solid skyblue;
+        padding: 8px;
+        font-size: 14px;
+    }
+}
+
+// Table Template 1 - Gradient Blue
+@mixin table-gradient-blue {
+    column-count: auto;
+    table-layout: auto;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 10px;
+    overflow: hidden;
+    
+    td, th, tr {
+        border: none;
+        padding: 8px;
+        font-size: 14px;
+        color: white;
+        text-align: center;
+    }
+    
+    th {
+        background: rgba(255,255,255,0.2);
+        font-weight: bold;
+    }
+    
+    tr:nth-child(even) {
+        background: rgba(255,255,255,0.1);
+    }
+}
+
+// Table Template 2 - Modern Dark
+@mixin table-modern-dark {
+    column-count: auto;
+    table-layout: auto;
+    background: #2c3e50;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    
+    td, th, tr {
+        border: 1px solid #34495e;
+        padding: 8px;
+        font-size: 14px;
+        color: #ecf0f1;
+    }
+    
+    th {
+        background: #34495e;
+        color: #3498db;
+        font-weight: bold;
+    }
+    
+    tr:hover {
+        background: #34495e;
+    }
+}
+
+// Table Template 3 - Neon Green
+@mixin table-neon-green {
+    column-count: auto;
+    table-layout: auto;
+    background: #0f3460;
+    border: 2px solid #00ff41;
+    border-radius: 5px;
+    
+    td, th, tr {
+        border: 1px solid #00ff41;
+        padding: 8px;
+        font-size: 14px;
+        color: #00ff41;
+        text-shadow: 0 0 5px #00ff41;
+    }
+    
+    th {
+        background: #001122;
+        color: #00ff41;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+}
+
+// Table Template 4 - Pastel Rainbow
+@mixin table-pastel-rainbow {
+    column-count: auto;
+    table-layout: auto;
+    border-radius: 15px;
+    overflow: hidden;
+    
+    td, th, tr {
+        border: none;
+        padding: 8px;
+        font-size: 14px;
+        color: #333;
+    }
+    
+    th {
+        background: #ffb3d9;
+        font-weight: bold;
+    }
+    
+    tr:nth-child(1) td { background: #ffcccc; }
+    tr:nth-child(2) td { background: #ffffcc; }
+    tr:nth-child(3) td { background: #ccffcc; }
+    tr:nth-child(4) td { background: #ccccff; }
+    tr:nth-child(5) td { background: #ffccff; }
+}
+
+// Table Template 5 - Glass Morphism
+@mixin table-glass {
+    column-count: auto;
+    table-layout: auto;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    
+    td, th, tr {
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 8px;
+        font-size: 14px;
+        color: #333;
+        background: rgba(255, 255, 255, 0.1);
+    }
+    
+    th {
+        background: rgba(255, 255, 255, 0.3);
+        font-weight: bold;
+    }
+}
+
+// Table Template 6 - Retro Orange
+@mixin table-retro-orange {
+    column-count: auto;
+    table-layout: auto;
+    background: #ff6b35;
+    border: 4px solid #f7931e;
+    transform: rotate(-1deg);
+    
+    td, th, tr {
+        border: 2px dashed #fff;
+        padding: 8px;
+        font-size: 14px;
+        color: white;
+        font-family: 'Courier New', monospace;
+    }
+    
+    th {
+        background: #f7931e;
+        color: #333;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+    
+    tr:nth-child(odd) {
+        background: rgba(255,255,255,0.1);
+    }
+}
+
+// Table Template 7 - Minimalist Shadow
+@mixin table-minimal-shadow {
+    column-count: auto;
+    table-layout: auto;
+    background: white;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    
+    td, th, tr {
+        border: none;
+        border-bottom: 1px solid #eee;
+        padding: 8px;
+        font-size: 14px;
+        color: #333;
+    }
+    
+    th {
+        background: #f8f9fa;
+        color: #555;
+        font-weight: 600;
+        border-bottom: 2px solid #dee2e6;
+    }
+    
+    tr:last-child td {
+        border-bottom: none;
+    }
+    
+    tr:hover {
+        background: #f8f9fa;
+    }
+}
+
+// Table Template 8 - Bold Zebra
+@mixin table-bold-zebra {
+    column-count: auto;
+    table-layout: auto;
+    border: 5px solid #333;
+    
+    td, th, tr {
+        border: 2px solid #333;
+        padding: 8px;
+        font-size: 14px;
+        font-weight: bold;
+    }
+    
+    th {
+        background: #333;
+        color: white;
+        text-transform: uppercase;
+    }
+    
+    tr:nth-child(odd) {
+        background: white;
+        color: #333;
+    }
+    
+    tr:nth-child(even) {
+        background: #333;
+        color: white;
+    }
+}
+
+// Table Template 9 - Gradient Purple
+@mixin table-gradient-purple {
+    column-count: auto;
+    table-layout: auto;
+    background: linear-gradient(45deg, #8360c3, #2ebf91);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    
+    td, th, tr {
+        border: none;
+        padding: 8px;
+        font-size: 14px;
+        color: white;
+    }
+    
+    th {
+        background: rgba(0,0,0,0.3);
+        font-weight: bold;
+        text-transform: capitalize;
+    }
+    
+    tr:hover {
+        background: rgba(255,255,255,0.1);
+        transform: scale(1.02);
+        transition: all 0.3s ease;
+    }
+}
+
+// FORM TEMPLATES
+
+// Form Template 1 - Modern Glass
+@mixin form-modern-glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.2);
+        color: #333;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            border-color: rgba(102, 126, 234, 0.5);
+            background: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+    }
+    
+    .form-submit {
+        background: linear-gradient(45deg, #667eea, #764ba2);
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 12px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+    }
+}
+
+// Form Template 2 - Neon Cyberpunk
+@mixin form-neon-cyberpunk {
+    background: #0a0a0a;
+    border: 2px solid #00ffff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 
+        0 0 20px rgba(0, 255, 255, 0.3),
+        inset 0 0 20px rgba(0, 255, 255, 0.1);
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #00ffff;
+        font-weight: 700;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        text-shadow: 0 0 10px #00ffff;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 15px;
+        border: 1px solid #00ffff;
+        border-radius: 8px;
+        background: rgba(0, 255, 255, 0.1);
+        color: #00ffff;
+        font-size: 14px;
+        font-family: 'Courier New', monospace;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            box-shadow: 0 0 15px #00ffff;
+            background: rgba(0, 255, 255, 0.2);
+        }
+        
+        &::placeholder {
+            color: rgba(0, 255, 255, 0.6);
+        }
+    }
+    
+    .form-submit {
+        background: transparent;
+        color: #00ffff;
+        border: 2px solid #00ffff;
+        padding: 15px 40px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #00ffff;
+            color: #000;
+            box-shadow: 0 0 30px #00ffff;
+        }
+    }
+}
+
+// Form Template 3 - Soft Neomorphism
+@mixin form-soft-neomorphism {
+    background: #e0e5ec;
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 
+        20px 20px 60px #bebebe,
+        -20px -20px 60px #ffffff;
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 12px;
+        color: #555;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 15px 20px;
+        border: none;
+        border-radius: 15px;
+        background: #e0e5ec;
+        color: #333;
+        font-size: 14px;
+        box-shadow: 
+            inset 8px 8px 16px #bebebe,
+            inset -8px -8px 16px #ffffff;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            box-shadow: 
+                inset 12px 12px 20px #bebebe,
+                inset -12px -12px 20px #ffffff;
+        }
+    }
+    
+    .form-submit {
+        background: #e0e5ec;
+        color: #555;
+        border: none;
+        padding: 15px 35px;
+        border-radius: 15px;
+        cursor: pointer;
+        font-weight: 600;
+        box-shadow: 
+            8px 8px 16px #bebebe,
+            -8px -8px 16px #ffffff;
+        transition: all 0.2s ease;
+        
+        &:hover {
+            box-shadow: 
+                4px 4px 8px #bebebe,
+                -4px -4px 8px #ffffff;
+        }
+        
+        &:active {
+            box-shadow: 
+                inset 4px 4px 8px #bebebe,
+                inset -4px -4px 8px #ffffff;
+        }
+    }
+}
+
+// Form Template 4 - Gradient Colorful
+@mixin form-gradient-colorful {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: white;
+        font-weight: 600;
+        font-size: 14px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 12px 16px;
+        border: none;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.9);
+        color: #333;
+        font-size: 14px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            background: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+    }
+    
+    .form-submit {
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        border: 2px solid white;
+        padding: 12px 30px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        backdrop-filter: blur(10px);
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: white;
+            color: #667eea;
+            transform: translateY(-2px);
+        }
+    }
+}
+
+// Form Template 5 - Dark Mode
+@mixin form-dark-mode {
+    background: #2c3e50;
+    border: 1px solid #34495e;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #ecf0f1;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid #34495e;
+        border-radius: 8px;
+        background: #34495e;
+        color: #ecf0f1;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            border-color: #3498db;
+            background: #2c3e50;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+        
+        &::placeholder {
+            color: #7f8c8d;
+        }
+    }
+    
+    .form-submit {
+        background: #3498db;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(52, 152, 219, 0.3);
+        }
+    }
+}
+
+// Form Template 6 - Minimal Clean
+@mixin form-minimal-clean {
+    background: white;
+    border: none;
+    border-radius: 0;
+    padding: 40px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    
+    .form-group {
+        margin-bottom: 30px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 400;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 15px 0;
+        border: none;
+        border-bottom: 1px solid #ddd;
+        background: transparent;
+        color: #333;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            border-bottom-color: #333;
+            padding-bottom: 14px;
+        }
+        
+        &::placeholder {
+            color: #999;
+        }
+    }
+    
+    .form-submit {
+        background: #333;
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 0;
+        cursor: pointer;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #555;
+        }
+    }
+}
+
+// Form Template 7 - Retro Vintage
+@mixin form-retro-vintage {
+    background: #f4f1e8;
+    border: 3px solid #8b4513;
+    border-radius: 0;
+    padding: 35px;
+    box-shadow: 
+        inset 0 0 0 5px #d2b48c,
+        0 0 0 8px #8b4513;
+    position: relative;
+    
+    &::before {
+        content: '';
+        position: absolute;
+        top: -10px;
+        left: -10px;
+        right: -10px;
+        bottom: -10px;
+        background: linear-gradient(45deg, #daa520, #cd853f);
+        z-index: -1;
+        border-radius: 5px;
+    }
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #8b4513;
+        font-weight: 700;
+        font-size: 14px;
+        font-family: serif;
+        text-transform: capitalize;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #8b4513;
+        border-radius: 0;
+        background: #fff8dc;
+        color: #8b4513;
+        font-size: 14px;
+        font-family: serif;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            background: #fffacd;
+            box-shadow: inset 0 0 5px rgba(139, 69, 19, 0.3);
+        }
+    }
+    
+    .form-submit {
+        background: #8b4513;
+        color: #f4f1e8;
+        border: 2px solid #8b4513;
+        padding: 12px 30px;
+        border-radius: 0;
+        cursor: pointer;
+        font-weight: 700;
+        font-family: serif;
+        text-transform: uppercase;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #a0522d;
+            border-color: #a0522d;
+        }
+    }
+}
+
+// Form Template 8 - Floating Labels
+@mixin form-floating-labels {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    
+    .form-group {
+        margin-bottom: 30px;
+        position: relative;
+    }
+    
+    label {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        color: #666;
+        font-size: 16px;
+        pointer-events: none;
+        transition: all 0.3s ease;
+        background: #f8f9fa;
+        padding: 0 5px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 15px;
+        border: 2px solid #dee2e6;
+        border-radius: 10px;
+        background: transparent;
+        color: #333;
+        font-size: 16px;
+        transition: all 0.3s ease;
+        
+        &:focus,
+        &:not(:placeholder-shown) {
+            outline: none;
+            border-color: #007bff;
+            
+            + label {
+                top: -8px;
+                left: 10px;
+                font-size: 12px;
+                color: #007bff;
+                font-weight: 600;
+            }
+        }
+    }
+    
+    .form-submit {
+        background: #007bff;
+        color: white;
+        border: none;
+        padding: 15px 35px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 123, 255, 0.3);
+        }
+    }
+}
+
+// Form Template 9 - Card Stack
+@mixin form-card-stack {
+    background: white;
+    border-radius: 20px;
+    padding: 0;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    
+    .form-header {
+        background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+        color: white;
+        padding: 25px 35px;
+        text-align: center;
+        
+        h2 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 300;
+        }
+    }
+    
+    .form-body {
+        padding: 35px;
+    }
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 15px;
+        border: 1px solid #e1e5e9;
+        border-radius: 8px;
+        background: #f8f9fa;
+        color: #333;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            border-color: #ff6b6b;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.1);
+        }
+    }
+    
+    .form-submit {
+        background: #ff6b6b;
+        color: white;
+        border: none;
+        padding: 15px 35px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        width: 100%;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #ee5a24;
+            transform: translateY(-1px);
+        }
+    }
+}
+
+// Form Template 10 - Split Design
+@mixin form-split-design {
+    background: white;
+    border-radius: 20px;
+    padding: 0;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    display: flex;
+    min-height: 400px;
+    
+    .form-side {
+        flex: 1;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        padding: 40px;
+        
+        h2 {
+            font-size: 28px;
+            font-weight: 300;
+            margin-bottom: 15px;
+        }
+        
+        p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+    }
+    
+    .form-main {
+        flex: 1;
+        padding: 40px;
+    }
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+    
+    label {
+        display: block;
+        margin-bottom: 8px;
+        color: #333;
+        font-weight: 600;
+        font-size: 14px;
+    }
+    
+    input, textarea, select {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid #f1f3f4;
+        border-radius: 10px;
+        background: #f8f9fa;
+        color: #333;
+        font-size: 14px;
+        transition: all 0.3s ease;
+        
+        &:focus {
+            outline: none;
+            border-color: #667eea;
+            background: white;
+        }
+    }
+    
+    .form-submit {
+        background: #667eea;
+        color: white;
+        border: none;
+        padding: 15px 35px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        
+        &:hover {
+            background: #5a6fd8;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+        }
+    }
+}

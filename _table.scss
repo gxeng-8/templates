@@ -1,0 +1,39 @@
+.tibol{
+    @include table;
+}
+
+.table-gradient-blue {
+    @include table-gradient-blue;
+}
+
+.table-modern-dark {
+    @include table-modern-dark;
+}
+
+.table-neon-green {
+    @include table-neon-green;
+}
+
+.table-pastel-rainbow {
+    @include table-pastel-rainbow;
+}
+
+.table-glass {
+    @include table-glass;
+}
+
+.table-retro-orange {
+    @include table-retro-orange;
+}
+
+.table-minimal-shadow {
+    @include table-minimal-shadow;
+}
+
+.table-bold-zebra {
+    @include table-bold-zebra;
+}
+
+.table-gradient-purple {
+    @include table-gradient-purple;
+}
